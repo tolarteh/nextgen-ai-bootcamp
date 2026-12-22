@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#850C22"
+backgroundColor = "#F5F1EE"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#301F25"
+linkColor = "#850C22"
+borderColor = "#DDD8D3"
+baseRadius = "0.25rem"
+font = "Montserrat:https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap, sans-serif"
+headingFont = "'Bricolage Grotesque':https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&display=swap, sans-serif"
+codeFont = "'Roboto Mono':https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap, monospace"
+
+[client]
+toolbarMode = "minimal"

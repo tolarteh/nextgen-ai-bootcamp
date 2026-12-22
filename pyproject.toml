@@ -1,7 +1,7 @@
 [project]
-name = "blank-app-template"
+name = "nextgen-ai-bootcamp"
 version = "0.1.0"
-description = "A simple Streamlit app template."
+description = "Student hub for the NextGen AI Masterclass bootcamp (Hong Kong, Jan 2027)."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [

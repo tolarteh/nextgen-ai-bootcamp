@@ -1,0 +1,25 @@
+/* Palette and fonts from DESIGN.md: change them here and in .streamlit/config.toml only. */
+:root {
+  --crimson: #850C22;     /* eyebrows, section headings, links, buttons */
+  --crimson-deep: #710811;
+  --band: linear-gradient(90deg, #980812, #370305);
+  --ink: #301F25;         /* titles and body */
+  --warm-grey: #55494A;   /* captions, footer */
+  --on-dark: #F4EFEF;     /* text on the band */
+  --blush: #F3E4E7;       /* the one highlighted item */
+  --card: #FFFFFF;
+  --line: #DDD8D3;
+  --heading-font: 'Bricolage Grotesque', sans-serif;
+}
+
+h1 { color: var(--ink) !important; letter-spacing: -0.01em; }
+h2, h3 { color: var(--crimson) !important; }
+button[kind="primary"]:hover { background: var(--crimson-deep) !important; }
+
+.st-key-hero { background: var(--band); padding: 2.5rem 2.75rem; }
+.st-key-hero h1, .st-key-hero p, .st-key-hero .eyebrow { color: var(--on-dark) !important; }
+.st-key-hero h1 { font-size: 3.2rem; line-height: 1.05; }
+
+.eyebrow { font-weight: 700; font-size: 0.8rem; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--crimson); margin-bottom: 0.25rem; }
+.footer { color: var(--warm-grey); font-size: 0.8rem; margin-top: 3rem; }

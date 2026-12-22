@@ -1,6 +1,12 @@
 import streamlit as st
 
-st.title("🎈 My new app")
-st.write(
-    "Let's start building! For help and inspiration, head over to [docs.streamlit.io](https://docs.streamlit.io/)."
-)
+from app import ui
+
+st.set_page_config(page_title="NextGen AI Masterclass", page_icon=":material/school:", layout="wide")
+ui.load_style()
+
+pages = [
+    st.Page("app/views/home.py", title="Start here", icon=":material/home:", default=True),
+]
+st.navigation(pages, position="top").run()
+ui.footer()
