@@ -33,7 +33,7 @@ prep, venue = st.columns(2, gap="large")
 with prep:
     st.subheader("Before you arrive", anchor=False)
     for item in info["before_you_arrive"]:
-        st.checkbox(item, key=f"prep-{item}")
+        st.checkbox(item, key=f"prep-{item}", wrap=True, persist_state="session")
 with venue:
     st.subheader("Where", anchor=False)
     st.html(f"<p>{info['venue']}{'' if info['venue_confirmed'] else ui.tbc('Room TBC')}</p>")
