@@ -6,6 +6,15 @@ info = ui.content("help")
 st.title("Resources & Help", anchor=False)
 ui.cards([("app/views/qna.py", "Ask a mentor", "Send a question and see the answers other teams got.")])
 
+tools = ui.content("tools")
+st.subheader("AI tools", anchor=False)
+st.write("Use Gemini during the bootcamp. The rest are for reference, with those not supported in Hong Kong at the end.")
+st.markdown("\n".join(
+    ["| Tool | Good for | Restrictions in Hong Kong |", "|---|---|---|"]
+    + [f"| [{t['name']}]({t['url']}) | {t['use']} | {t['restriction']} [Source]({t['source']}) |" for t in tools["tool"]]
+))
+ui.note(f"Restrictions come from public information on each provider's site, checked on {tools['checked']}. They can change.")
+
 st.subheader("Career resources", anchor=False)
 day.sessions("Career")
 

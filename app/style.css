@@ -68,3 +68,11 @@ button[kind="primary"]:hover { background: var(--crimson-deep) !important; }
 .slot.now { background: var(--blush); border-radius: 0.75rem; padding-left: 1rem; }
 .kind { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em;
   text-transform: uppercase; color: var(--warm-grey); margin-left: 0.5rem; }
+
+/* On phones each table row becomes a stacked block, so no column is cut. */
+@media (max-width: 640px) {
+  .stMarkdown thead { display: none; }
+  .stMarkdown :is(table, tbody, tr, td) { display: block; border: none !important; padding: 0.1rem 0 !important; }
+  .stMarkdown tr { border-bottom: 1px solid var(--line) !important; padding: 0.75rem 0 !important; }
+  .stMarkdown td:first-child { font-weight: 700; }
+}

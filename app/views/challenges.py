@@ -9,6 +9,7 @@ brief, judging, toolkit = st.tabs(["The 10 problems", "Judging", "Pitch toolkit"
 
 with brief:
     st.write("Your team chooses one problem in Module 1. Each card shows what you are expected to deliver.")
+    st.page_link("app/views/resources_help.py", label="See the AI tools you can use", icon=":material/arrow_forward:")
     challenges = ui.content("challenges")["challenge"]
     pathways = sorted({c["pathway"] for c in challenges})
     picked = st.pills("Filter by pathway", pathways, selection_mode="multi") or pathways

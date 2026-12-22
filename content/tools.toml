@@ -1,0 +1,59 @@
+# Order: the bootcamp tool, then tools with no restriction found, then tools not supported in Hong Kong.
+# Check every source again before the event and update the date.
+checked = "22 December 2026"
+
+[[tool]]
+name = "Gemini (bootcamp tool)"
+url = "https://gemini.google.com"
+use = "Explain ideas, write text, get help with code"
+restriction = "No restriction found. Google lists Hong Kong as supported."
+source = "https://support.google.com/gemini/answer/13575153"
+
+[[tool]]
+name = "Google Colab"
+url = "https://colab.research.google.com"
+use = "Run notebooks in the browser"
+restriction = "No restriction found. Google lists Hong Kong. Its AI features need an account aged 18 or over."
+source = "https://support.google.com/googleone/answer/16105039"
+
+[[tool]]
+name = "Microsoft Copilot"
+url = "https://copilot.microsoft.com"
+use = "General assistant, second opinion"
+restriction = "No restriction found. Microsoft's limits for China do not cover Hong Kong."
+source = "https://support.microsoft.com/en-us/topic/26de43a1-c176-4908-bef7-29c8c37ac7ce"
+
+[[tool]]
+name = "GitHub Copilot"
+url = "https://github.com/features/copilot"
+use = "Code suggestions in your editor"
+restriction = "No restriction found. Hong Kong is not among the places GitHub restricts."
+source = "https://docs.github.com/en/site-policy/other-site-policies/github-and-trade-controls"
+
+[[tool]]
+name = "Gemini Notebook (formerly NotebookLM)"
+url = "https://notebooklm.google.com"
+use = "Ask questions about your own documents"
+restriction = "**Not supported.** Hong Kong is not on Google's list."
+source = "https://support.google.com/gemininotebook/answer/16164461"
+
+[[tool]]
+name = "Google AI Studio and Gemini API"
+url = "https://aistudio.google.com"
+use = "Call Gemini models from code"
+restriction = "**Not supported.** Hong Kong is not on Google's list."
+source = "https://ai.google.dev/gemini-api/docs/available-regions"
+
+[[tool]]
+name = "ChatGPT"
+url = "https://chatgpt.com"
+use = "General assistant"
+restriction = "**Not supported.** Hong Kong is not on OpenAI's list."
+source = "https://help.openai.com/en/articles/7947663-chatgpt-supported-countries"
+
+[[tool]]
+name = "Claude"
+url = "https://claude.ai"
+use = "General assistant"
+restriction = "**Not supported.** Hong Kong is not on Anthropic's list."
+source = "https://www.anthropic.com/supported-countries"

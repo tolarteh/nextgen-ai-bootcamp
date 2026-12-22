@@ -27,6 +27,7 @@ All event copy lives in `content/`, so most changes need no code:
 | `content/materials.toml` | Speaker, objective, resources, takeaways and exit checklist per session (leave `url = ""` until a link is ready) |
 | `content/challenges.toml` | The 10 problem statements |
 | `content/pitch.toml` | Judging criteria, submission steps, awards and pitch toolkit |
+| `content/tools.toml` | AI tools and their restrictions in Hong Kong, with sources and the date checked |
 | `content/help.toml` | FAQ, quick fixes and organiser contact |
 
 ### Clear a "to be confirmed" marker
