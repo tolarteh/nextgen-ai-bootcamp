@@ -1,4 +1,4 @@
-# Judging and submission. Set tbc = "" on a step once its details are confirmed.
+# Judging, submission and pitch toolkit. Set tbc = "" on a step once its details are confirmed.
 criteria = ["Innovation", "Technical execution", "Feasibility", "Presentation"]
 criteria_tbc = "Weights to be confirmed"
 
@@ -33,3 +33,33 @@ names = ["Grand Champion: best overall AI prototype", "Most realistic and market
 [[award]]
 group = "Individual"
 names = ["Future AI Leader", "Best Technical Innovator", "Most Valuable Presenter"]
+
+[[toolkit]]
+title = "Structure your pitch"
+items = [
+  "The person and the problem: who has it and what it costs them",
+  "What they do today: this is your baseline",
+  "Your solution, shown live or with your backup demo",
+  "The result: your measure against the baseline",
+  "The limits: one failure case and what a person still decides",
+  "What you would do next",
+]
+
+[[toolkit]]
+title = "Show the AI at work"
+items = [
+  "Say in one sentence what goes in and what comes out",
+  "Walk through one real example, from input to decision",
+  "Explain why AI beats the simple rule here, with your number",
+  "Say so when the data is synthetic",
+  "Show where the tool steps back and asks a person",
+]
+
+[[toolkit]]
+title = "Explain the value"
+items = [
+  "Name the customer: who uses it and who would pay for it",
+  "Give one measurable benefit: time saved, cost avoided or people reached",
+  "Say what it takes to run it in real life: data, people and money",
+  "Claim only what you tested this weekend",
+]

@@ -5,7 +5,7 @@ from app import ui
 pitch = ui.content("pitch")
 st.title("AI Innovation Challenge", anchor=False)
 st.write("Pick a real business problem, build an AI prototype with your team and pitch it to the judges on Day 2.")
-brief, judging = st.tabs(["The 10 problems", "Judging"])
+brief, judging, toolkit = st.tabs(["The 10 problems", "Judging", "Pitch toolkit"])
 
 with brief:
     st.write("Your team chooses one problem in Module 1. Each card shows what you are expected to deliver.")
@@ -39,3 +39,9 @@ with judging:
     st.subheader("Awards", anchor=False)
     for award in pitch["award"]:
         st.markdown(f"**{award['group']}:** " + " · ".join(award["names"]))
+
+with toolkit:
+    for col, part in zip(st.columns(3), pitch["toolkit"]):
+        with col.container(border=True, key=f"card-{part['title']}", height="stretch"):
+            st.subheader(part["title"], anchor=False)
+            st.markdown("\n".join(f"1. {item}" for item in part["items"]))
