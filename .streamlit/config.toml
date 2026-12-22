@@ -11,6 +11,7 @@ blueBackgroundColor = "#F3E4E7"
 borderColor = "#918587"
 baseFontSize = 17
 paddingTop = "0rem"
+paddingBottom = "3rem"
 baseRadius = "0.25rem"
 font = "Montserrat:https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap, sans-serif"
 headingFont = "'Bricolage Grotesque':https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&display=swap, sans-serif"

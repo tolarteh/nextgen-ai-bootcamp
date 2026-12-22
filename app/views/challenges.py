@@ -13,7 +13,7 @@ picked = st.pills("Filter by pathway", pathways, selection_mode="multi") or path
 shown = [(n, c) for n, c in enumerate(challenges, 1) if c["pathway"] in picked]
 for row in range(0, len(shown), 2):
     for col, (n, c) in zip(st.columns(2), shown[row:row + 2]):
-        with col.container(border=True, key=f"card-{n}"):
+        with col.container(border=True, key=f"card-{n}", height="stretch"):
             ui.eyebrow(f"{n:02d} | {c['pathway']}" + (" | Partner priority" if c["partner"] else ""))
             st.subheader(c["title"], anchor=False)
             st.write(c["objective"])

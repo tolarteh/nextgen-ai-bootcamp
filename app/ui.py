@@ -40,8 +40,9 @@ def tbc(text: str = "TBC") -> str:
 
 
 def footer() -> None:
-    st.image(str(ROOT / "assets" / "crimson_logo_crimson.png"), width=140)
-    st.html(f'<div class="footer">{PROGRAMME} | Hong Kong, {DATES}</div>')
+    with st.container(key="footer"):
+        st.image(str(ROOT / "assets" / "crimson_logo_crimson.png"), width=140)
+        st.html(f'<div class="footer">{PROGRAMME} | Hong Kong, {DATES}</div>')
 
 
 @st.cache_data
