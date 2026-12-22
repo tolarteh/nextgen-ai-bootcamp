@@ -22,5 +22,6 @@ for tab, day in zip(st.tabs([d["name"] for d in days]), days):
             f'<div><b>{item["title"]}</b><span class="kind">{item["kind"]}</span>'
             f'<p>{item["focus"]}</p></div></div>'
         )
-    tab.subheader(day["label"], anchor=False)
+    with tab:
+        ui.venue(day)
     tab.html("".join(rows))

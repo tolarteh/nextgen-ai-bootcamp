@@ -1,11 +1,17 @@
 # Programme rundown (13 Oct 2026 version). Times are Hong Kong time (HKT).
+# Venues, hours and the 08:30 registration still need the organiser's final word:
+# set venue_confirmed = true on a day to remove its "to be confirmed" marker.
 [[day]]
 date = "2027-01-23"
 name = "Day 1"
-label = "Saturday 23 January: learn, choose, build"
+label = "Saturday 23 January"
+venue = "Standard Chartered Bank Building, 30/F"
+address = "4-4A Des Voeux Road Central, Hong Kong"
+hours = "08:30 to 18:30"
+venue_confirmed = false
 
 [[day.item]]
-time = "08:45"
+time = "08:30"
 title = "Registration"
 kind = "Logistics"
 focus = "Check-in, badge collection and team assembly."
@@ -64,10 +70,26 @@ title = "Career discovery: AI-powered resume masterclass"
 kind = "Module"
 focus = "Bring a soft-copy CV. AI editing tools, prompt techniques and how recruitment filters work."
 
+[[day.item]]
+time = "18:00"
+title = "Wrap-up"
+kind = "Logistics"
+focus = "Plans for Day 2, which is at a different venue."
+
 [[day]]
 date = "2027-01-24"
 name = "Day 2"
-label = "Sunday 24 January: polish, pitch, celebrate"
+label = "Sunday 24 January"
+venue = "One Causeway Bay Wealth Management Centre, 18/F"
+address = "281 Gloucester Road, Hong Kong"
+hours = "08:30 to 19:00"
+venue_confirmed = false
+
+[[day.item]]
+time = "08:30"
+title = "Registration"
+kind = "Logistics"
+focus = "Check in at the Day 2 venue. It is not the same building as Day 1."
 
 [[day.item]]
 time = "08:45"

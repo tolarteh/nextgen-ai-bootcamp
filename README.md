@@ -22,10 +22,10 @@ All event copy lives in `content/`, so most changes need no code:
 
 | File | What it holds |
 |---|---|
-| `content/schedule.toml` | Both days, start times in HKT |
+| `content/schedule.toml` | Both days: venue, hours and start times in HKT |
 | `content/challenges.toml` | The 10 problem statements |
 | `content/materials.toml` | Resources per session (leave `url = ""` until a link is ready) and exit checklists |
-| `content/info.toml` | Venue, before-you-arrive list, awards |
+| `content/info.toml` | Before-you-arrive list, awards |
 
 Design rules (colours, fonts, logos) follow the event's DESIGN.md; the theme is in
 `.streamlit/config.toml` and `app/style.css`.

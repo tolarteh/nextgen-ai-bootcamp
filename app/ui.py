@@ -34,9 +34,19 @@ def note(text: str) -> None:
     st.markdown(f":small[:gray[{text}]]")
 
 
-def tbc(text: str = "TBC") -> str:
-    """Inline marker for details not confirmed yet."""
-    return f'<span class="tbc">{text}</span>'
+def tbc(text: str = "To be confirmed") -> None:
+    """Marker for details not confirmed yet."""
+    st.html(f'<span class="tbc">{text}</span>')
+
+
+def venue(day: dict) -> None:
+    """Card with where and when one day happens."""
+    with st.container(border=True, key=f"card-venue-{day['name']}", height="stretch"):
+        eyebrow(f"{day['name']} | {day['label']}")
+        st.subheader(day["venue"], anchor=False)
+        st.markdown(f"{day['address']}\n\n**{day['hours']}**")
+        if not day["venue_confirmed"]:
+            tbc("Venue and hours to be confirmed")
 
 
 def footer() -> None:

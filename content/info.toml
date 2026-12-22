@@ -1,6 +1,3 @@
-venue = "Standard Chartered, One Causeway Bay, Hong Kong"
-venue_confirmed = false  # room, floor and directions still to come
-
 before_you_arrive = [
   "Bring a charged laptop and its charger",
   "Have your CV ready as a PDF or Word file for the resume masterclass",
