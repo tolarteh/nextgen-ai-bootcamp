@@ -1,8 +1,25 @@
-before_you_arrive = [
-  "Bring a charged laptop and its charger",
-  "Have your CV ready as a PDF or Word file for the resume masterclass",
+travel_note = "Coming from overseas? You are responsible for your own travel arrangements and for any visa application you need."
+
+[[checklist]]
+title = "What to bring"
+items = ["Laptop and charger", "Mobile phone", "Notebook", "Valid identification"]
+
+[[checklist]]
+title = "What to prepare"
+items = [
+  "Update your CV and save it as a PDF or Word file for the resume masterclass",
+  "Read any pre-reading you receive",
+  "Look through the programme for both days",
   "Read the 10 challenges and pick your top three",
   "Follow the setup guide so the notebooks open on your laptop (guide coming soon)",
+]
+
+[[checklist]]
+title = "Before travelling"
+items = [
+  "Check both venues: each day is in a different building",
+  "Review your travel arrangements",
+  "Save the organiser's contact details",
 ]
 
 [[award]]

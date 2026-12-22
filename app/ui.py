@@ -57,6 +57,13 @@ def venue(day: dict) -> None:
             tbc("Venue and hours to be confirmed")
 
 
+def venues() -> None:
+    """Both venue cards side by side."""
+    for col, day in zip(st.columns(2), content("schedule")["day"]):
+        with col:
+            venue(day)
+
+
 def footer() -> None:
     with st.container(key="footer"):
         st.image(str(ROOT / "assets" / "crimson_logo_crimson.png"), width=140)

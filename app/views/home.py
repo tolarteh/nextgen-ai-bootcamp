@@ -19,6 +19,7 @@ with st.container(key="hero"):
 
 st.write("")
 ui.cards([
+    ("app/views/before_you_arrive.py", "Before You Arrive", "Where to go, what to bring and what to prepare."),
     ("app/views/day_1.py", "Day 1", "Schedule and materials to learn, choose and build."),
     ("app/views/day_2.py", "Day 2", "Schedule and materials to polish, pitch and celebrate."),
     ("app/views/challenges.py", "Challenges", "Ten real-world problems. Your team picks one."),
@@ -26,16 +27,8 @@ ui.cards([
 ])
 
 st.subheader("Where to be", anchor=False)
-for col, day in zip(st.columns(2), ui.content("schedule")["day"]):
-    with col:
-        ui.venue(day)
+ui.venues()
 
-prep, awards = st.columns(2, gap="large")
-with prep:
-    st.subheader("Before you arrive", anchor=False)
-    for item in info["before_you_arrive"]:
-        st.checkbox(item, key=f"prep-{item}", wrap=True, persist_state="session")
-with awards:
-    st.subheader("Awards", anchor=False)
-    for award in info["award"]:
-        st.markdown(f"**{award['group']}:** " + " · ".join(award["names"]))
+st.subheader("Awards", anchor=False)
+for award in info["award"]:
+    st.markdown(f"**{award['group']}:** " + " · ".join(award["names"]))
