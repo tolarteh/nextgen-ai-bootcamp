@@ -1,0 +1,90 @@
+# The 10 real-world problem statements (programme rundown, 13 Oct 2026).
+[[challenge]]
+title = "FinTech and wealth management"
+pathway = "Predictive AI"
+partner = true
+objective = "Build an interactive scenario simulator that estimates how likely a hypothetical household is to fall into financial difficulty."
+approach = "Generate synthetic household data and simulate income swings, unexpected expenses and savings with Monte Carlo methods. Compare a machine learning model against a simple budgeting baseline."
+deliverable = "A tool that lets users compare financial scenarios and see how resilient they are."
+extension = "Probability calibration, uncertainty quantification and stress testing, or customer churn prediction."
+
+[[challenge]]
+title = "Preventative health and insurance"
+pathway = "Predictive AI"
+partner = true
+objective = "Explore how AI can prioritise preventative wellness support when resources are limited."
+approach = "Use simulated wellness programme data to predict disengagement, compare outreach strategies and check for bias and missing data."
+deliverable = "An outreach prioritisation tool with adjustable resource limits and human oversight."
+extension = "Cost-sensitive optimisation and fairness analysis."
+
+[[challenge]]
+title = "Financial literacy"
+pathway = "Retrieval-based AI"
+partner = true
+objective = "Build an adaptive tutor that answers from reliable educational resources and adjusts to each learner."
+approach = "Compare keyword and semantic retrieval, measure answer relevance and choose the next question based on what the learner has shown they understand."
+deliverable = "A tutor that gives sourced explanations, checks mastery and suggests what to learn next."
+extension = "Retrieval-augmented generation (RAG) and richer learner models."
+
+[[challenge]]
+title = "Housing affordability in Asia"
+pathway = "Predictive AI"
+partner = false
+objective = "Help people weigh rent, location, space and commute against each other."
+approach = "Use simulated Hong Kong-style housing data to build and evaluate rent prediction models."
+deliverable = "A housing explorer that finds options within a user's budget and commute limits."
+extension = "Uncertainty quantification and multi-objective optimisation with Pareto frontiers."
+
+[[challenge]]
+title = "Ageing population and healthcare"
+pathway = "Anomaly detection"
+partner = false
+objective = "Spot meaningful changes in elderly residents' daily routines without flooding caregivers with alerts."
+approach = "Simulate activity and sensor data; compare statistical anomaly detection with methods such as Isolation Forest."
+deliverable = "A monitoring dashboard that flags unusual patterns for caregiver review."
+extension = "Personalised detection, sensor failure analysis and adapting to changing routines."
+
+[[challenge]]
+title = "Green technology and sustainability"
+pathway = "Predictive AI"
+partner = false
+objective = "Optimise energy use while balancing cost, sustainability and operations."
+approach = "Forecast demand with historical consumption data (for example the UCI Appliances Energy Prediction dataset) and compare scheduling strategies."
+deliverable = "An energy scheduling tool that compares consumption, cost and environmental trade-offs."
+extension = "Robust optimisation under uncertain demand and prices."
+
+[[challenge]]
+title = "Poverty and financial inclusion"
+pathway = "Retrieval-based AI"
+partner = false
+objective = "Make financial services and educational resources easier to reach for underserved communities."
+approach = "Build retrieval over a curated set of official resources, possibly in English and Traditional Chinese."
+deliverable = "A navigation assistant that finds relevant services, cites its sources and points to official help."
+extension = "Multilingual semantic retrieval and grounded generative AI."
+
+[[challenge]]
+title = "Supply chain, logistics and trade finance"
+pathway = "Predictive AI"
+partner = false
+objective = "Reduce the operational and financial impact of supply chain disruptions."
+approach = "Predict shipment delays with simulated logistics data and compare routes on reliability, cost and working-capital exposure."
+deliverable = "A decision-support tool that compares shipping strategies under disruption scenarios."
+extension = "Supplier dependency graphs, correlated disruptions and multi-objective optimisation."
+
+[[challenge]]
+title = "Cybersecurity and data privacy"
+pathway = "Anomaly detection"
+partner = false
+objective = "Flag likely fraud while protecting privacy and keeping false alarms low."
+approach = "Compare rule-based detection with machine learning classifiers on simulated transactions, including shifting behaviour."
+deliverable = "A fraud review dashboard that ranks suspicious transactions for a human to check."
+extension = "Calibration, distribution-shift detection and automated privacy safeguards."
+
+[[challenge]]
+title = "AI for scientific discovery: better batteries"
+pathway = "Scientific discovery"
+partner = false
+objective = "Show how AI can speed up discovery of higher energy density batteries by choosing the most informative experiments."
+approach = "Train a surrogate model on an existing scientific dataset and compare AI-guided candidate selection with random selection."
+deliverable = "An interactive workflow where each new observation informs the next candidate."
+extension = "Active learning, Bayesian optimisation and closed-loop discovery."

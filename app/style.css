@@ -23,6 +23,7 @@ button[kind="primary"]:hover { background: var(--crimson-deep) !important; }
 .eyebrow { font-weight: 700; font-size: 0.8rem; letter-spacing: 0.12em;
   text-transform: uppercase; color: var(--crimson); margin-bottom: 0.25rem; }
 .footer { color: var(--warm-grey); font-size: 0.8rem; margin-top: 3rem; }
+[class*="st-key-card-"] { background: var(--card); border: none !important; border-radius: 0; }
 
 .slot { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1.25rem;
   padding: 1rem 0; border-bottom: 1px solid var(--line); }
