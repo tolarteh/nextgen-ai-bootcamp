@@ -23,3 +23,13 @@ button[kind="primary"]:hover { background: var(--crimson-deep) !important; }
 .eyebrow { font-weight: 700; font-size: 0.8rem; letter-spacing: 0.12em;
   text-transform: uppercase; color: var(--crimson); margin-bottom: 0.25rem; }
 .footer { color: var(--warm-grey); font-size: 0.8rem; margin-top: 3rem; }
+
+.slot { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1.25rem;
+  padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.slot .t { font-family: var(--heading-font); font-weight: 700; font-size: 1.35rem; color: var(--crimson); }
+.slot b { color: var(--ink); font-size: 1.05rem; }
+.slot p { margin: 0.2rem 0 0; }
+.slot.break { opacity: 0.6; }
+.slot.now { background: var(--blush); border-radius: 0.75rem; padding-left: 1rem; }
+.kind { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--warm-grey); margin-left: 0.5rem; }

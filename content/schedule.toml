@@ -1,0 +1,136 @@
+# Programme rundown (13 Oct 2026 version). Times are Hong Kong time (HKT).
+[[day]]
+date = "2027-01-23"
+name = "Day 1"
+label = "Saturday 23 January: learn, choose, build"
+
+[[day.item]]
+time = "08:45"
+title = "Registration"
+kind = "Logistics"
+focus = "Check-in, badge collection and team assembly."
+
+[[day.item]]
+time = "09:15"
+title = "Opening ceremony"
+kind = "Ceremony"
+focus = "Welcome remarks by Crimson Education, Prudential and Standard Chartered."
+
+[[day.item]]
+time = "09:30"
+title = "Module 1: Introduction, problem selection and ideation"
+kind = "Module"
+focus = "The 10 real-world problems; teams align with AI experts and professors."
+
+[[day.item]]
+time = "10:45"
+title = "Morning break"
+kind = "Break"
+focus = "Refreshments and informal networking."
+
+[[day.item]]
+time = "11:00"
+title = "Module 2: AI tooling and rapid prototyping"
+kind = "Module"
+focus = "Worked notebook, then team starter notebooks; prompting and architecture design."
+
+[[day.item]]
+time = "12:30"
+title = "Lunch"
+kind = "Break"
+focus = "Catered lunch."
+
+[[day.item]]
+time = "13:30"
+title = "Module 3a: Group solution sprint I"
+kind = "Sprint"
+focus = "Kick-start the build with the teaching team."
+
+[[day.item]]
+time = "15:30"
+title = "Afternoon break"
+kind = "Break"
+focus = "Coffee and tea."
+
+[[day.item]]
+time = "15:45"
+title = "Module 3b: Group solution sprint II"
+kind = "Sprint"
+focus = "Define your MVP and draft the presentation deck."
+
+[[day.item]]
+time = "17:15"
+title = "Career discovery: AI-powered resume masterclass"
+kind = "Module"
+focus = "Bring a soft-copy CV. AI editing tools, prompt techniques and how recruitment filters work."
+
+[[day]]
+date = "2027-01-24"
+name = "Day 2"
+label = "Sunday 24 January: polish, pitch, celebrate"
+
+[[day.item]]
+time = "08:45"
+title = "Module 3c: Group solution sprint III"
+kind = "Sprint"
+focus = "Refine the prototype. Hard freeze at 10:30."
+
+[[day.item]]
+time = "10:30"
+title = "Morning break"
+kind = "Break"
+focus = "Coffee, tea and refreshments."
+
+[[day.item]]
+time = "10:45"
+title = "Module 4: Pitching and storytelling workshop"
+kind = "Module"
+focus = "Deck structure, delivery and executive communication. Final deck submission."
+
+[[day.item]]
+time = "12:00"
+title = "Lunch"
+kind = "Break"
+focus = "Catered networking lunch."
+
+[[day.item]]
+time = "13:00"
+title = "Final pitch prep and rehearsal"
+kind = "Sprint"
+focus = "Finalise scripts, practise timing and run dry runs with mentors."
+
+[[day.item]]
+time = "14:00"
+title = "Group presentations: stage 1"
+kind = "Pitch"
+focus = "Three rooms, 3 to 4 groups each; each tutor picks a finalist."
+
+[[day.item]]
+time = "14:50"
+title = "Coffee break"
+kind = "Break"
+focus = "Coffee, tea and refreshments."
+
+[[day.item]]
+time = "15:20"
+title = "Top 3 finalists: grand pitch showcase"
+kind = "Pitch"
+focus = "The three shortlisted teams pitch to the judges and the full audience."
+
+[[day.item]]
+time = "16:15"
+title = "Executive panel: how AI is transforming job markets"
+kind = "Ceremony"
+focus = "Senior leaders from Crimson, Prudential and Standard Chartered. Families join from 16:00."
+
+[[day.item]]
+time = "17:10"
+title = "Awards and closing ceremony"
+kind = "Ceremony"
+focus = "Winning teams and individual awards; certificates for every student."
+
+[[day.item]]
+time = "17:45"
+title = "Networking reception"
+kind = "Logistics"
+focus = "Drinks and light bites with executives, professors and peers."

@@ -7,6 +7,7 @@ ui.load_style()
 
 pages = [
     st.Page("app/views/home.py", title="Start here", icon=":material/home:", default=True),
+    st.Page("app/views/schedule.py", title="Schedule", icon=":material/calendar_month:"),
 ]
 st.navigation(pages, position="top").run()
 ui.footer()
