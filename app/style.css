@@ -53,7 +53,7 @@ button[kind="primary"]:hover { background: var(--crimson-deep) !important; }
 .slot .t { font-family: var(--heading-font); font-weight: 700; font-size: 1.35rem; color: var(--crimson); }
 .slot b { color: var(--ink); font-size: 1.05rem; }
 .slot p { margin: 0.2rem 0 0; }
-.slot.break { opacity: 0.6; }
+.slot.break * { color: var(--warm-grey); font-weight: 400; }
 .slot.now { background: var(--blush); border-radius: 0.75rem; padding-left: 1rem; }
 .kind { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em;
   text-transform: uppercase; color: var(--warm-grey); margin-left: 0.5rem; }

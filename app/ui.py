@@ -29,6 +29,11 @@ def eyebrow(text: str) -> None:
     st.html(f'<div class="eyebrow">{text}</div>')
 
 
+def note(text: str) -> None:
+    """Secondary text. st.caption fades to 60% opacity, below the 4.5:1 contrast minimum."""
+    st.markdown(f":small[:gray[{text}]]")
+
+
 def tbc(text: str = "TBC") -> str:
     """Inline marker for details not confirmed yet."""
     return f'<span class="tbc">{text}</span>'

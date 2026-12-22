@@ -4,7 +4,7 @@ from app import ui
 
 ui.eyebrow("Programme")
 st.title("Two days, hour by hour", anchor=False)
-st.caption("All times are Hong Kong time (HKT).")
+ui.note("All times are Hong Kong time (HKT).")
 
 now = ui.now_hkt()
 days = ui.content("schedule")["day"]

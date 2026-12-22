@@ -27,7 +27,7 @@ pages = [
 for col, (path, title, blurb) in zip(st.columns(4), pages):
     with col.container(border=True, key=f"card-{title}", height="stretch"):
         st.page_link(path, label=f"**{title}**", icon=":material/arrow_forward:")
-        st.caption(blurb)
+        ui.note(blurb)
 
 prep, venue = st.columns(2, gap="large")
 with prep:

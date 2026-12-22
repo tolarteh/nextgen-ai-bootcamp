@@ -29,7 +29,7 @@ with ask:
             if q["answer"]:
                 st.info(q["answer"], icon=":material/forum:")
             else:
-                st.caption("Waiting for a mentor")
+                ui.note("Waiting for a mentor")
 
 with desk:
     passcode = qna.secret("mentor_passcode") or "demo"
@@ -38,7 +38,7 @@ with desk:
     if st.text_input("Mentor passcode", type="password") == passcode:
         mentor = st.text_input("Your name as shown to students", value="Mentor")
         waiting = [q for q in store.all() if not q["answer"]]
-        st.caption(f"{len(waiting)} questions waiting")
+        ui.note(f"{len(waiting)} questions waiting")
         for q in waiting:
             with st.form(f"answer-{q['id']}", border=True):
                 ui.eyebrow(f"{q['topic']} | {q['team']}")
