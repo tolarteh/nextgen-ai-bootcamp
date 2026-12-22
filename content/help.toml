@@ -1,0 +1,50 @@
+# Set contact to an event email and phone number once confirmed, e.g. "help@example.org | +852 0000 0000".
+contact = ""
+
+[[faq]]
+q = "Is it the same venue both days?"
+a = "No. Each day is in a different building. Check the address on the Day 1 and Day 2 pages before you leave."
+
+[[faq]]
+q = "Do I need my own laptop?"
+a = "Yes. Bring it charged, with its charger. The notebooks run in your browser."
+
+[[faq]]
+q = "Do I need to know how to code?"
+a = "You will work with short Python notebooks. Module 2 starts from the basics, and mentors help every team."
+
+[[faq]]
+q = "Do I need a team before I arrive?"
+a = "No. Teams come together at registration on Day 1."
+
+[[faq]]
+q = "Which challenge will my team work on?"
+a = "Your team chooses one of the ten problems during Module 1. Read them before you come and pick your top three."
+
+[[faq]]
+q = "Is lunch included?"
+a = "Yes. Lunch and refreshments are provided on both days."
+
+[[faq]]
+q = "Will I get a certificate?"
+a = "Yes. Every student receives one at the closing ceremony on Day 2."
+
+[[faq]]
+q = "Can my family come?"
+a = "Families join on Day 2 from 16:00, for the executive panel and the awards."
+
+[[fix]]
+problem = "NameError in a notebook"
+try = "A cell above was not run. Choose Runtime, then Run before."
+
+[[fix]]
+problem = "The notebook disconnected"
+try = "Reconnect, then choose Runtime and Run all."
+
+[[fix]]
+problem = "KeyError with a column name"
+try = "Print df.columns and check the spelling of the column."
+
+[[fix]]
+problem = "This portal does not load"
+try = "Refresh the page. If it still fails, tell a member of the Crimson Education team."

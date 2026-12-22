@@ -11,6 +11,7 @@ st.title("Ask the mentors", anchor=False)
 ask, desk = st.tabs(["Questions", "Mentor desk"])
 
 with ask:
+    ui.note("Everyone can read this page: leave out names, phone numbers and other personal details.")
     with st.form("ask", clear_on_submit=True, border=False):
         team, topic = st.columns(2)
         row = {"team": team.selectbox("Team", TEAMS), "topic": topic.selectbox("Topic", TOPICS)}

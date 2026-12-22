@@ -36,7 +36,7 @@ exit = ["First version runs end to end", "Baseline to beat is written down", "Pr
 
 [[module]]
 name = "Resume masterclass"
-sections = ["Day 1"]
+sections = ["Day 1", "Career"]
 title = "AI-powered career discovery"
 when = "Day 1, 17:15"
 summary = "Three short talks: industry resumes, academic CVs, and bridging academia and industry. Use AI editing tools on your own CV and see how recruitment filters read it."
