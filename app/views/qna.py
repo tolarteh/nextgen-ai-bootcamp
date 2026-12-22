@@ -14,7 +14,7 @@ with ask:
     with st.form("ask", clear_on_submit=True, border=False):
         team, topic = st.columns(2)
         row = {"team": team.selectbox("Team", TEAMS), "topic": topic.selectbox("Topic", TOPICS)}
-        question = st.text_area("Your question", placeholder="What are you stuck on?")
+        question = st.text_area("Your question", placeholder="What are you stuck on?", required=True)
         if st.form_submit_button("Send question", type="primary") and question.strip():
             store.add(qna.new_question(question=question.strip(), **row))
             st.toast("Sent. A mentor will answer here.", icon=":material/check_circle:")
