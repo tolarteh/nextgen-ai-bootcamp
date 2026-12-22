@@ -5,6 +5,7 @@ description = "Student hub for the NextGen AI Masterclass bootcamp (Hong Kong, J
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "gspread>=6.1",
     "streamlit>=1.61.1",
 ]
 
