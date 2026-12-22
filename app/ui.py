@@ -45,7 +45,6 @@ def footer() -> None:
         st.html(f'<div class="footer">{PROGRAMME} | Hong Kong, {DATES}</div>')
 
 
-@st.cache_data
 def content(name: str) -> dict:
     """Read a TOML file from content/ (all event copy lives there, not in code)."""
     return tomllib.loads((ROOT / "content" / f"{name}.toml").read_text())
