@@ -1,3 +1,4 @@
+welcome = "Two days, one team and a real problem to solve with AI. Use this portal to get ready, follow each day and find your materials."
 travel_note = "Coming from overseas? You are responsible for your own travel arrangements and for any visa application you need."
 
 [[checklist]]
@@ -21,3 +22,15 @@ items = [
   "Review your travel arrangements",
   "Save the organiser's contact details",
 ]
+
+[[outcome]]
+title = "AI literacy"
+text = "Understand how AI works, where it fails and how to use it responsibly."
+
+[[outcome]]
+title = "AI-powered career discovery"
+text = "Use AI tools to find your strengths, explore career paths and improve your CV."
+
+[[outcome]]
+title = "Real-world AI problem solving"
+text = "Build a working prototype with your team and pitch it to industry judges."
