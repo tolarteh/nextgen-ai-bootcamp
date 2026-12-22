@@ -1,6 +1,8 @@
-# Leave url = "" until a link is confirmed; the app shows it as "coming soon".
+# sections: the pages that show the module.
+# Leave url = "" until a link is confirmed; the app shows it as "soon".
 [[module]]
 name = "Module 1"
+sections = ["Day 1"]
 title = "Introduction, problem selection and ideation"
 when = "Day 1, 09:30"
 summary = "AI users vs builders, the four workflow patterns, the core technical stack, and what to automate vs keep human-led. Ends with your team problem canvas."
@@ -12,27 +14,30 @@ exit = ["User", "Measurable target", "Baseline", "Inputs", "Outputs", "Failure m
 
 [[module]]
 name = "Module 2"
+sections = ["Day 1"]
 title = "AI tooling and rapid prototyping"
 when = "Day 1, 11:00"
 summary = "One shared worked notebook, then your pathway's starter notebook: data and leakage, a small classifier, held-out evaluation, AI-assisted debugging and safe deferral."
 resources = [
   { label = "Setup guide", url = "" },
   { label = "Shared worked notebook", url = "" },
-  { label = "Starter notebook for your pathway", url = "" },
+  { label = "Pathway starter notebook", url = "" },
 ]
 exit = ["Run and modify a starter notebook", "Explain one model prediction: inputs, output and confidence"]
 
 [[module]]
-name = "Sprints"
-title = "Group solution sprints I to III"
-when = "Day 1, 13:30 to Day 2, 10:30"
-summary = "Build with mentors on hand. Sprint III ends with a hard prototype freeze at 10:30 on Sunday."
-resources = [{ label = "Backup demo checklist", url = "" }]
-exit = ["Reproducible prototype, frozen at 10:30", "Documented failure case", "Clear abstention or human-review point", "Saved evaluation results"]
+name = "Module 3, sprints I and II"
+sections = ["Day 1"]
+title = "Build your solution"
+when = "Day 1, 13:30 and 15:45"
+summary = "Build with mentors on hand: define your MVP, get a first version running and draft the presentation deck."
+resources = [{ label = "Pathway starter notebook", url = "" }]
+exit = ["First version runs end to end", "Baseline to beat is written down", "Presentation deck drafted"]
 
 [[module]]
 name = "Resume masterclass"
-title = "Career discovery: AI-powered resume masterclass"
+sections = ["Day 1"]
+title = "AI-powered career discovery"
 when = "Day 1, 17:15"
 summary = "Three short talks: industry resumes, academic CVs, and bridging academia and industry. Use AI editing tools on your own CV and see how recruitment filters read it."
 resources = [
@@ -42,7 +47,17 @@ resources = [
 exit = ["Bring your CV as a PDF or Word file", "Tailor one section to a target role", "Check it against a recruitment filter"]
 
 [[module]]
+name = "Module 3, sprint III"
+sections = ["Day 2"]
+title = "Final evaluation and prototype freeze"
+when = "Day 2, 08:45"
+summary = "Run the final evaluation, test with another team, polish and prepare a backup demo. Prototypes freeze at 10:30."
+resources = [{ label = "Backup demo checklist", url = "" }]
+exit = ["Reproducible prototype, frozen at 10:30", "Documented failure case", "Clear abstention or human-review point", "Saved evaluation results"]
+
+[[module]]
 name = "Module 4"
+sections = ["Day 2"]
 title = "Pitching and storytelling"
 when = "Day 2, 10:45"
 summary = "Pitch deck structure, delivery and executive communication. Submit the final deck before lunch."

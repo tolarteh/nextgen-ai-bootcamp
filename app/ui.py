@@ -39,6 +39,14 @@ def tbc(text: str = "To be confirmed") -> None:
     st.html(f'<span class="tbc">{text}</span>')
 
 
+def cards(links: list[tuple[str, str, str]]) -> None:
+    """Row of cards that open a page: (page path, title, one line about it)."""
+    for col, (path, title, blurb) in zip(st.columns(len(links)), links):
+        with col.container(border=True, key=f"card-go-{title}", height="stretch"):
+            st.page_link(path, label=f"**{title}**", icon=":material/arrow_forward:")
+            note(blurb)
+
+
 def venue(day: dict) -> None:
     """Card with where and when one day happens."""
     with st.container(border=True, key=f"card-venue-{day['name']}", height="stretch"):

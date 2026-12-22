@@ -18,16 +18,12 @@ with st.container(key="hero"):
     logo.image(str(ui.ROOT / "assets" / "crimson_logo_white.png"), width=200)
 
 st.write("")
-pages = [
-    ("app/views/schedule.py", "Schedule", "Both days, hour by hour, with what's on now."),
+ui.cards([
+    ("app/views/day_1.py", "Day 1", "Schedule and materials to learn, choose and build."),
+    ("app/views/day_2.py", "Day 2", "Schedule and materials to polish, pitch and celebrate."),
     ("app/views/challenges.py", "Challenges", "Ten real-world problems. Your team picks one."),
-    ("app/views/materials.py", "Materials", "Slides, notebooks and checklists for each session."),
     ("app/views/qna.py", "Q&A", "Stuck? Ask the mentors and see their answers."),
-]
-for col, (path, title, blurb) in zip(st.columns(4), pages):
-    with col.container(border=True, key=f"card-go-{title}", height="stretch"):
-        st.page_link(path, label=f"**{title}**", icon=":material/arrow_forward:")
-        ui.note(blurb)
+])
 
 st.subheader("Where to be", anchor=False)
 for col, day in zip(st.columns(2), ui.content("schedule")["day"]):
