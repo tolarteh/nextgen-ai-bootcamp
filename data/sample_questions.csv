@@ -1,0 +1,6 @@
+id,asked_at,team,topic,question,answer,answered_by,answered_at
+q1,2027-01-23 09:52,Team 3,Challenges,Can we combine the housing challenge with the green technology one?,Pick one as your main problem so judges can compare fairly. You can borrow ideas from the other in your stretch goal.,Mentor,2027-01-23 09:58
+q2,2027-01-23 11:24,Team 7,Notebooks and code,Our notebook says ModuleNotFoundError for sklearn. What should we run?,"Run the setup cell at the top again, then restart the runtime. If it still fails, raise your hand and a mentor will come over.",Mentor,2027-01-23 11:27
+q3,2027-01-23 14:05,Team 1,Notebooks and code,How do we know if our model is better than the baseline?,,,
+q4,2027-01-23 16:40,Not in a team yet,Pitching,How long is the stage 1 pitch?,,,
+q5,2027-01-23 17:20,Team 5,Resume,Should my CV be one page for internships in Hong Kong?,"For most internships, yes. Keep it to one page and lead with projects that show results.",Mentor,2027-01-23 17:31
