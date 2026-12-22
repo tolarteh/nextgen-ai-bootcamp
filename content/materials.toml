@@ -1,0 +1,53 @@
+# Leave url = "" until a link is confirmed; the app shows it as "coming soon".
+[[module]]
+name = "Module 1"
+title = "Introduction, problem selection and ideation"
+when = "Day 1, 09:30"
+summary = "AI users vs builders, the four workflow patterns, the core technical stack, and what to automate vs keep human-led. Ends with your team problem canvas."
+resources = [
+  { label = "Module 1 slides", url = "" },
+  { label = "Team problem canvas", url = "" },
+]
+exit = ["User", "Measurable target", "Baseline", "Inputs", "Outputs", "Failure mode", "Human-review point"]
+
+[[module]]
+name = "Module 2"
+title = "AI tooling and rapid prototyping"
+when = "Day 1, 11:00"
+summary = "One shared worked notebook, then your pathway's starter notebook: data and leakage, a small classifier, held-out evaluation, AI-assisted debugging and safe deferral."
+resources = [
+  { label = "Setup guide", url = "" },
+  { label = "Shared worked notebook", url = "" },
+  { label = "Starter notebook for your pathway", url = "" },
+]
+exit = ["Run and modify a starter notebook", "Explain one model prediction: inputs, output and confidence"]
+
+[[module]]
+name = "Sprints"
+title = "Group solution sprints I to III"
+when = "Day 1, 13:30 to Day 2, 10:30"
+summary = "Build with mentors on hand. Sprint III ends with a hard prototype freeze at 10:30 on Sunday."
+resources = [{ label = "Backup demo checklist", url = "" }]
+exit = ["Reproducible prototype, frozen at 10:30", "Documented failure case", "Clear abstention or human-review point", "Saved evaluation results"]
+
+[[module]]
+name = "Resume masterclass"
+title = "Career discovery: AI-powered resume masterclass"
+when = "Day 1, 17:15"
+summary = "Three short talks: industry resumes, academic CVs, and bridging academia and industry. Use AI editing tools on your own CV and see how recruitment filters read it."
+resources = [
+  { label = "Masterclass slides", url = "" },
+  { label = "Prompt pack for your CV", url = "" },
+]
+exit = ["Bring your CV as a PDF or Word file", "Tailor one section to a target role", "Check it against a recruitment filter"]
+
+[[module]]
+name = "Module 4"
+title = "Pitching and storytelling"
+when = "Day 2, 10:45"
+summary = "Pitch deck structure, delivery and executive communication. Submit the final deck before lunch."
+resources = [
+  { label = "Pitch deck template", url = "" },
+  { label = "Final deck submission", url = "" },
+]
+exit = ["Deck follows the template", "Pitch fits the time limit", "Deck submitted"]
