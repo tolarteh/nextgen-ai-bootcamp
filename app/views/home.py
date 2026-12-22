@@ -25,7 +25,7 @@ pages = [
     ("app/views/qna.py", "Q&A", "Stuck? Ask the mentors and see their answers."),
 ]
 for col, (path, title, blurb) in zip(st.columns(4), pages):
-    with col.container(border=True, key=f"card-{title}", height="stretch"):
+    with col.container(border=True, key=f"card-go-{title}", height="stretch"):
         st.page_link(path, label=f"**{title}**", icon=":material/arrow_forward:")
         ui.note(blurb)
 

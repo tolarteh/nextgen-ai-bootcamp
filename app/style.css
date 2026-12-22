@@ -36,10 +36,17 @@ button[kind="primary"]:hover { background: var(--crimson-deep) !important; }
 @media (max-width: 1000px) { .brand { width: 80vw; } }  /* own row, tabs below */
 @media (max-width: 640px) { .st-key-nav a { padding: 0 0.7rem; } }
 
-.st-key-hero { background: var(--band); padding: 2.5rem 2.75rem; }
+.st-key-hero { background: var(--band); padding: clamp(1.5rem, 4vw, 2.75rem); }
 .st-key-hero h1, .st-key-hero p, .st-key-hero .eyebrow { color: var(--on-dark) !important; }
-.st-key-hero h1 { font-size: 3.2rem; line-height: 1.05; }
+.st-key-hero h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); line-height: 1.05; }
 .st-key-hero .countdown { font-weight: 700; }
+[class*="st-key-card-go-"] { position: relative; }
+[class*="st-key-card-go-"]:hover { background: var(--blush); }
+[class*="st-key-card-go-"] a { padding: 0; }
+[class*="st-key-card-go-"] a:hover { background: none; }
+/* The link covers the whole card, so a click or tap anywhere opens the page. */
+[class*="st-key-card-go-"] > :has(a) { position: static; }
+[class*="st-key-card-go-"] a::after { content: ""; position: absolute; inset: 0; }
 
 .eyebrow { font-weight: 700; font-size: 0.8rem; letter-spacing: 0.12em;
   text-transform: uppercase; color: var(--crimson); margin-bottom: 0.25rem; }
