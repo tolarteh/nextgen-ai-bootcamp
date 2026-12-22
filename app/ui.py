@@ -15,6 +15,16 @@ def load_style() -> None:
     st.html(f"<style>{(ROOT / 'app' / 'style.css').read_text()}</style>")
 
 
+def top_nav(pages: list, current) -> None:
+    """Tabs built from page links, so every page stays visible on phones too."""
+    with st.container(horizontal=True, vertical_alignment="center", gap="xsmall", key="nav"):
+        st.html(f'<div class="brand">{PROGRAMME}</div>', width="content")
+        for page in pages:
+            with st.container(width="content", key="nav-current" if page == current else None):
+                st.page_link(page)
+    st.space("small")
+
+
 def eyebrow(text: str) -> None:
     st.html(f'<div class="eyebrow">{text}</div>')
 

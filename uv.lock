@@ -402,7 +402,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "gspread", specifier = ">=6.1" },
-    { name = "streamlit", specifier = ">=1.61.1" },
+    { name = "streamlit", specifier = ">=1.68" },
 ]
 
 [[package]]

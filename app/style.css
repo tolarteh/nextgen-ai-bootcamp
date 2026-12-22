@@ -16,6 +16,26 @@ h1 { color: var(--ink) !important; letter-spacing: -0.01em; }
 h2, h3 { color: var(--crimson) !important; }
 button[kind="primary"]:hover { background: var(--crimson-deep) !important; }
 
+/* Navigation: white bar across the screen. From tablet up it stays in view while
+   scrolling, below the Fork/GitHub toolbar that Streamlit Cloud may add on top. */
+.st-key-nav { background: var(--card); padding: 0.9rem 0;
+  box-shadow: 0 0 0 100vmax var(--card), 0 1px 0 100vmax var(--line);
+  clip-path: inset(0 -100vmax -1px); }
+.st-key-nav a { min-height: 2.75rem; padding: 0 0.9rem; }
+.st-key-nav a p { font-size: 1.0625rem; font-weight: 600; }
+.st-key-nav a:hover { background: var(--blush); }
+.st-key-nav a:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.st-key-nav-current a, .st-key-nav-current a:hover { background: var(--crimson); }
+.st-key-nav-current a * { color: #FFFFFF !important; }
+.brand { font-family: var(--heading-font); font-weight: 700; font-size: 1.25rem;
+  color: var(--crimson); margin-right: 1.5rem; }
+@media (min-width: 641px) {
+  div:has(> .st-key-nav) { position: sticky; top: 0; z-index: 100; }
+  .stApp:has([data-testid="stToolbarActions"]) div:has(> .st-key-nav) { top: 3.75rem; }
+}
+@media (max-width: 1000px) { .brand { width: 80vw; } }  /* own row, tabs below */
+@media (max-width: 640px) { .st-key-nav a { padding: 0 0.7rem; } }
+
 .st-key-hero { background: var(--band); padding: 2.5rem 2.75rem; }
 .st-key-hero h1, .st-key-hero p, .st-key-hero .eyebrow { color: var(--on-dark) !important; }
 .st-key-hero h1 { font-size: 3.2rem; line-height: 1.05; }
