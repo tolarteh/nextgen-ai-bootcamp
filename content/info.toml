@@ -21,11 +21,3 @@ items = [
   "Review your travel arrangements",
   "Save the organiser's contact details",
 ]
-
-[[award]]
-group = "Team"
-names = ["Grand Champion: best overall AI prototype", "Most realistic and market-ready pitch", "Most innovative social impact AI"]
-
-[[award]]
-group = "Individual"
-names = ["Future AI Leader", "Best Technical Innovator", "Most Valuable Presenter"]

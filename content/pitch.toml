@@ -1,0 +1,35 @@
+# Judging and submission. Set tbc = "" on a step once its details are confirmed.
+criteria = ["Innovation", "Technical execution", "Feasibility", "Presentation"]
+criteria_tbc = "Weights to be confirmed"
+
+[[step]]
+title = "Freeze your prototype"
+when = "Day 2, 10:30"
+detail = "Sprint III ends and nothing changes in the prototype after this."
+tbc = ""
+
+[[step]]
+title = "Submit your final deck"
+when = "Day 2, during Module 4"
+detail = "Module 4 runs from 10:45 to 12:00. Rehearsals start at 13:00."
+tbc = "Deadline and link to be confirmed"
+
+[[step]]
+title = "Pitch to your tutor"
+when = "Day 2, 14:00"
+detail = "All ten teams present in three groups. The best team of each group goes to the final."
+tbc = "Pitch duration to be confirmed"
+
+[[step]]
+title = "Final pitch"
+when = "Day 2, 15:20"
+detail = "The three finalists present to the judges and the full audience."
+tbc = "Pitch duration to be confirmed"
+
+[[award]]
+group = "Team"
+names = ["Grand Champion: best overall AI prototype", "Most realistic and market-ready pitch", "Most innovative social impact AI"]
+
+[[award]]
+group = "Individual"
+names = ["Future AI Leader", "Best Technical Innovator", "Most Valuable Presenter"]

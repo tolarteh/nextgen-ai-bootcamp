@@ -11,7 +11,7 @@ menu = [home, prepare, day_1, day_2, resources]
 
 # Pages opened from a card, with the menu tab that stays lit while they are open.
 inside = {
-    st.Page("app/views/challenges.py", title="Challenges"): day_2,
+    st.Page("app/views/challenges.py", title="AI Innovation Challenge"): day_2,
     st.Page("app/views/qna.py", title="Ask a mentor"): resources,
 }
 

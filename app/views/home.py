@@ -4,7 +4,6 @@ import streamlit as st
 
 from app import ui
 
-info = ui.content("info")
 days_left = (date(2027, 1, 23) - ui.now_hkt().date()).days
 
 with st.container(key="hero"):
@@ -22,13 +21,9 @@ ui.cards([
     ("app/views/before_you_arrive.py", "Before You Arrive", "Where to go, what to bring and what to prepare."),
     ("app/views/day_1.py", "Day 1", "Schedule and materials to learn, choose and build."),
     ("app/views/day_2.py", "Day 2", "Schedule and materials to polish, pitch and celebrate."),
-    ("app/views/challenges.py", "Challenges", "Ten real-world problems. Your team picks one."),
+    ("app/views/challenges.py", "AI Innovation Challenge", "The ten problems, how judging works and what to submit."),
     ("app/views/qna.py", "Q&A", "Stuck? Ask the mentors and see their answers."),
 ])
 
 st.subheader("Where to be", anchor=False)
 ui.venues()
-
-st.subheader("Awards", anchor=False)
-for award in info["award"]:
-    st.markdown(f"**{award['group']}:** " + " · ".join(award["names"]))

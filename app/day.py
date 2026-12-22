@@ -9,7 +9,7 @@ def show(n: int) -> None:
     st.title(f"{day['name']}: {day['title']}", anchor=False)
     ui.venue(day)
     ui.cards([
-        ("app/views/challenges.py", "Challenges", "Ten real-world problems. Your team picks one."),
+        ("app/views/challenges.py", "AI Innovation Challenge", "The ten problems, how judging works and what to submit."),
         ("app/views/qna.py", "Ask a mentor", "Stuck? Send a question and see the answers."),
     ])
     st.subheader("Sessions and materials", anchor=False)

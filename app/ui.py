@@ -34,9 +34,10 @@ def note(text: str) -> None:
     st.markdown(f":small[:gray[{text}]]")
 
 
-def tbc(text: str = "To be confirmed") -> None:
-    """Marker for details not confirmed yet."""
-    st.html(f'<span class="tbc">{text}</span>')
+def tbc(text: str) -> None:
+    """Marker for details not confirmed yet; an empty text shows nothing."""
+    if text:
+        st.html(f'<span class="tbc">{text}</span>')
 
 
 def cards(links: list[tuple[str, str, str]]) -> None:
