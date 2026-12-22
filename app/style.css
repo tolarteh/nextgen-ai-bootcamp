@@ -12,8 +12,12 @@
   --heading-font: 'Bricolage Grotesque', sans-serif;
 }
 
+h1, h2, h3 { text-wrap: balance; }
 h1 { color: var(--ink) !important; letter-spacing: -0.01em; }
 h2, h3 { color: var(--crimson) !important; }
+h2 { margin-top: 1.5rem; }  /* closer to its own section than to the one above */
+.stMarkdown :is(p, li) { max-width: 60ch; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--ink) !important; outline-offset: 2px; }
 button[kind="primary"]:hover { background: var(--crimson-deep) !important; }
 
 /* Navigation: white bar across the screen. From tablet up it stays in view while
@@ -24,12 +28,12 @@ button[kind="primary"]:hover { background: var(--crimson-deep) !important; }
 .st-key-nav a { min-height: 2.75rem; padding: 0 0.9rem; }
 .st-key-nav a p { font-size: 1.0625rem; font-weight: 600; }
 .st-key-nav a:hover { background: var(--blush); }
-.st-key-nav a:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
 .st-key-nav-current a, .st-key-nav-current a:hover { background: var(--crimson); }
 .st-key-nav-current a * { color: #FFFFFF !important; }
 .brand { font-family: var(--heading-font); font-weight: 700; font-size: 1.25rem;
   color: var(--crimson); margin-right: 1.5rem; }
 @media (min-width: 641px) {
+  .st-key-hero [data-testid="stColumn"]:last-child [data-testid="stVerticalBlock"] { align-items: flex-end; }
   div:has(> .st-key-nav) { position: sticky; top: 0; z-index: 100; }
   .stApp:has([data-testid="stToolbarActions"]) div:has(> .st-key-nav) { top: 3.75rem; }
 }
@@ -41,8 +45,9 @@ button[kind="primary"]:hover { background: var(--crimson-deep) !important; }
 .st-key-hero h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); line-height: 1.05; }
 .st-key-hero .tagline { font-size: 1.35rem; font-weight: 600; }
 .st-key-hero .countdown { font-weight: 700; }
-[class*="st-key-card-go-"] { position: relative; }
-[class*="st-key-card-go-"]:hover { background: var(--blush); }
+/* Blush means "opens a page"; white cards only inform. */
+[class*="st-key-card-go-"][class] { position: relative; background: var(--blush); }
+[class*="st-key-card-go-"]:hover { box-shadow: inset 0 0 0 2px var(--crimson); }
 [class*="st-key-card-go-"] a { padding: 0; }
 [class*="st-key-card-go-"] a:hover { background: none; }
 [class*="st-key-card-go-"] a p { font-size: 1.125rem; color: var(--crimson); }
@@ -56,18 +61,19 @@ button[kind="primary"]:hover { background: var(--crimson-deep) !important; }
 .footer { color: var(--warm-grey); font-size: 0.85rem; }
 [class*="st-key-card-"] { background: var(--card); border: none !important; border-radius: 0; }
 [data-testid="stExpander"] details { background: var(--card); }
-.tbc { display: inline-block; border: 1px dashed var(--crimson); color: var(--crimson); border-radius: 999px;
-  padding: 0 0.6rem; font-size: 0.72rem; font-weight: 700; }
+[data-testid="stExpander"] summary { min-height: 2.75rem; }
+.stMarkdown tbody tr:first-child { background: var(--blush); }  /* AI tools: the bootcamp tool */
+.tbc { display: inline-block; border: 1px dashed var(--crimson); color: var(--crimson); border-radius: 0.75rem;
+  padding: 0 0.6rem; font-size: 0.8rem; font-weight: 700; }
 
 .slot { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1.25rem;
   padding: 1rem 0; border-bottom: 1px solid var(--line); }
-.slot .t { font-family: var(--heading-font); font-weight: 700; font-size: 1.35rem; color: var(--crimson); }
+.slot .t { font-family: var(--heading-font); font-weight: 700; font-size: 1.35rem; color: var(--crimson);
+  font-variant-numeric: tabular-nums; }
 .slot b { color: var(--ink); font-size: 1.05rem; }
 .slot p { margin: 0.2rem 0 0; }
 .slot.break * { color: var(--warm-grey); font-weight: 400; }
 .slot.now { background: var(--blush); border-radius: 0.75rem; padding-left: 1rem; }
-.kind { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em;
-  text-transform: uppercase; color: var(--warm-grey); margin-left: 0.5rem; }
 
 /* On phones each table row becomes a stacked block, so no column is cut. */
 @media (max-width: 640px) {

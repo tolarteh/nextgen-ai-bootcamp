@@ -26,10 +26,11 @@ ui.cards([
 ])
 st.write(info["welcome"])
 
-st.subheader("Where to be", anchor=False)
+st.header("Where to be", anchor=False)
 ui.venues()
 
-st.subheader("What you will take away", anchor=False)
-for col, outcome in zip(st.columns(3), info["outcome"]):
-    with col.container(border=True, key=f"card-{outcome['title']}", height="stretch"):
-        st.markdown(f"**{outcome['title']}**\n\n{outcome['text']}")
+st.header("What you will take away", anchor=False)
+for col, outcome in zip(st.columns(3, gap="large"), info["outcome"]):
+    with col:
+        st.subheader(outcome["title"], anchor=False)
+        st.write(outcome["text"])

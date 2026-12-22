@@ -13,9 +13,9 @@ def show(n: int) -> None:
         ("app/views/resources_help.py", "AI tools", "What you can use in Hong Kong, starting with Gemini."),
         ("app/views/qna.py", "Ask a mentor", "Stuck? Send a question and see the answers."),
     ])
-    st.subheader("Sessions and materials", anchor=False)
+    st.header("Sessions and materials", anchor=False)
     sessions(day["name"])
-    st.subheader("Schedule", anchor=False)
+    st.header("Schedule", anchor=False)
     timeline(day)
 
 
@@ -31,8 +31,7 @@ def timeline(day: dict) -> None:
             classes.append("now")
         rows.append(
             f'<div class="{" ".join(classes)}"><div class="t">{item["time"]}</div>'
-            f'<div><b>{item["title"]}</b><span class="kind">{item["kind"]}</span>'
-            f'<p>{item["focus"]}</p></div></div>'
+            f'<div><b>{item["title"]}</b><p>{item["focus"]}</p></div></div>'
         )
     st.html("".join(rows))
 
@@ -49,8 +48,9 @@ def sessions(section: str) -> None:
             links, checklist = st.columns(2, gap="large")
             links.markdown("**Resources**")
             for r in m["resources"]:
-                label = r["label"] if r["url"] else f"{r['label']} (soon)"
-                links.link_button(label, r["url"] or "#", disabled=not r["url"], width="stretch")
+                if r["url"]:
+                    links.link_button(r["label"], r["url"], width="stretch")
+            links.markdown("\n".join(f"- {r['label']} (coming soon)" for r in m["resources"] if not r["url"]))
             links.markdown("**Key takeaways**\n" + "".join(f"\n- {t}" for t in m["takeaways"]))
             checklist.markdown("**Before you leave the session**")
             done = [

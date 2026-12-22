@@ -18,13 +18,13 @@ tbc = "Deadline and link to be confirmed"
 title = "Pitch to your tutor"
 when = "Day 2, 14:00"
 detail = "All ten teams present in three groups. The best team of each group goes to the final."
-tbc = "Pitch duration to be confirmed"
+tbc = "Duration to be confirmed"
 
 [[step]]
 title = "Final pitch"
 when = "Day 2, 15:20"
 detail = "The three finalists present to the judges and the full audience."
-tbc = "Pitch duration to be confirmed"
+tbc = "Duration to be confirmed"
 
 [[award]]
 group = "Team"

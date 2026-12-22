@@ -28,16 +28,17 @@ with brief:
                     )
 
 with judging:
-    st.subheader("What the judges score", anchor=False)
+    st.header("What the judges score", anchor=False)
     st.markdown(" · ".join(f"**{c}**" for c in pitch["criteria"]))
     ui.tbc(pitch["criteria_tbc"])
-    st.subheader("From prototype to final pitch", anchor=False)
+    st.header("From prototype to final pitch", anchor=False)
     for col, step in zip(st.columns(4), pitch["step"]):
         with col.container(border=True, key=f"card-{step['title']}", height="stretch"):
             ui.eyebrow(step["when"])
-            st.markdown(f"**{step['title']}**\n\n{step['detail']}")
+            st.subheader(step["title"], anchor=False)
+            st.write(step["detail"])
             ui.tbc(step["tbc"])
-    st.subheader("Awards", anchor=False)
+    st.header("Awards", anchor=False)
     for award in pitch["award"]:
         st.markdown(f"**{award['group']}:** " + " · ".join(award["names"]))
 
