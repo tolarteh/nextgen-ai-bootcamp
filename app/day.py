@@ -43,13 +43,14 @@ def sessions(section: str) -> None:
         if section not in m["sections"]:
             continue
         with st.expander(f"**{m['name']}: {m['title']}**"):
-            ui.note(m["when"])
-            st.write(m["summary"])
+            ui.note(f"{m['when']} | {m['speaker']}")
+            st.markdown(f"**Objective.** {m['objective']}")
             links, checklist = st.columns(2, gap="large")
             links.markdown("**Resources**")
             for r in m["resources"]:
                 label = r["label"] if r["url"] else f"{r['label']} (soon)"
                 links.link_button(label, r["url"] or "#", disabled=not r["url"], width="stretch")
+            links.markdown("**Key takeaways**\n" + "".join(f"\n- {t}" for t in m["takeaways"]))
             checklist.markdown("**Before you leave the session**")
             done = [
                 checklist.checkbox(item, key=f"{m['name']}-{item}", wrap=True, persist_state="session")

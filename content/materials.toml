@@ -5,7 +5,13 @@ name = "Module 1"
 sections = ["Day 1"]
 title = "Introduction, problem selection and ideation"
 when = "Day 1, 09:30"
-summary = "AI users vs builders, the four workflow patterns, the core technical stack, and what to automate vs keep human-led. Ends with your team problem canvas."
+speaker = "Teaching team, name to be confirmed"
+objective = "Tell AI users from AI builders, recognise the four workflow patterns and define the problem your team will solve."
+takeaways = [
+  "Predictive, generative, retrieval and agentic AI suit different problems",
+  "Agents combine model outputs, tools, state and action controls",
+  "Decide early what to automate and what a person keeps",
+]
 resources = [
   { label = "Module 1 slides", url = "" },
   { label = "Team problem canvas", url = "" },
@@ -17,7 +23,13 @@ name = "Module 2"
 sections = ["Day 1"]
 title = "AI tooling and rapid prototyping"
 when = "Day 1, 11:00"
-summary = "One shared worked notebook, then your pathway's starter notebook: data and leakage, a small classifier, held-out evaluation, AI-assisted debugging and safe deferral."
+speaker = "Teaching team, name to be confirmed"
+objective = "Run and change a starter notebook, test a small model fairly and explain one of its predictions."
+takeaways = [
+  "Compare your model with a simple baseline, on data it has never seen",
+  "Leave out data you would only know after the outcome: that is leakage",
+  "When the model is unsure, hand the case to a person",
+]
 resources = [
   { label = "Setup guide", url = "" },
   { label = "Shared worked notebook", url = "" },
@@ -30,7 +42,13 @@ name = "Module 3, sprints I and II"
 sections = ["Day 1"]
 title = "Build your solution"
 when = "Day 1, 13:30 and 15:45"
-summary = "Build with mentors on hand: define your MVP, get a first version running and draft the presentation deck."
+speaker = "Teaching team"
+objective = "Turn your problem canvas into a first working version and a draft of your presentation."
+takeaways = [
+  "Get a small version working end to end, then improve it",
+  "Write down your baseline and results as you go: your pitch needs them",
+  "Stuck for ten minutes? Ask a mentor or cut the scope",
+]
 resources = [{ label = "Pathway starter notebook", url = "" }]
 exit = ["First version runs end to end", "Baseline to beat is written down", "Presentation deck drafted"]
 
@@ -39,7 +57,13 @@ name = "Resume masterclass"
 sections = ["Day 1", "Career"]
 title = "AI-powered career discovery"
 when = "Day 1, 17:15"
-summary = "Three short talks: industry resumes, academic CVs, and bridging academia and industry. Use AI editing tools on your own CV and see how recruitment filters read it."
+speaker = "Tomás Olarte and the teaching team"
+objective = "Tailor your CV to an industry or academic role with AI tools, and see how recruitment filters read it."
+takeaways = [
+  "Industry and academic CVs answer different questions",
+  "Use AI to edit your experience, never to invent it",
+  "Remove personal details before you paste a CV into an AI tool",
+]
 resources = [
   { label = "Masterclass slides", url = "" },
   { label = "Prompt pack for your CV", url = "" },
@@ -51,7 +75,13 @@ name = "Module 3, sprint III"
 sections = ["Day 2"]
 title = "Final evaluation and prototype freeze"
 when = "Day 2, 08:45"
-summary = "Run the final evaluation, test with another team, polish and prepare a backup demo. Prototypes freeze at 10:30."
+speaker = "Teaching team"
+objective = "Check your prototype against your target, fix what matters and freeze it at 10:30."
+takeaways = [
+  "Another team will find problems you no longer see",
+  "Record one failure case: knowing the limits makes your pitch stronger",
+  "Keep a backup demo in case the live one fails",
+]
 resources = [{ label = "Backup demo checklist", url = "" }]
 exit = ["Reproducible prototype, frozen at 10:30", "Documented failure case", "Clear abstention or human-review point", "Saved evaluation results"]
 
@@ -60,7 +90,13 @@ name = "Module 4"
 sections = ["Day 2"]
 title = "Pitching and storytelling"
 when = "Day 2, 10:45"
-summary = "Pitch deck structure, delivery and executive communication. Submit the final deck before lunch."
+speaker = "Teaching team, name to be confirmed"
+objective = "Build a clear pitch deck, practise your delivery and submit the final version."
+takeaways = [
+  "Start with the person who has the problem, not with the technology",
+  "Show one result against your baseline",
+  "Rehearse with a timer",
+]
 resources = [
   { label = "Pitch deck template", url = "" },
   { label = "Final deck submission", url = "" },
