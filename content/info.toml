@@ -1,0 +1,17 @@
+venue = "Standard Chartered, One Causeway Bay, Hong Kong"
+venue_confirmed = false  # room, floor and directions still to come
+
+before_you_arrive = [
+  "Bring a charged laptop and its charger",
+  "Have your CV ready as a PDF or Word file for the resume masterclass",
+  "Read the 10 challenges and pick your top three",
+  "Follow the setup guide so the notebooks open on your laptop (guide coming soon)",
+]
+
+[[award]]
+group = "Team"
+names = ["Grand Champion: best overall AI prototype", "Most realistic and market-ready pitch", "Most innovative social impact AI"]
+
+[[award]]
+group = "Individual"
+names = ["Future AI Leader", "Best Technical Innovator", "Most Valuable Presenter"]

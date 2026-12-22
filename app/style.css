@@ -19,11 +19,14 @@ button[kind="primary"]:hover { background: var(--crimson-deep) !important; }
 .st-key-hero { background: var(--band); padding: 2.5rem 2.75rem; }
 .st-key-hero h1, .st-key-hero p, .st-key-hero .eyebrow { color: var(--on-dark) !important; }
 .st-key-hero h1 { font-size: 3.2rem; line-height: 1.05; }
+.st-key-hero .countdown { font-weight: 700; }
 
 .eyebrow { font-weight: 700; font-size: 0.8rem; letter-spacing: 0.12em;
   text-transform: uppercase; color: var(--crimson); margin-bottom: 0.25rem; }
 .footer { color: var(--warm-grey); font-size: 0.8rem; margin-top: 3rem; }
 [class*="st-key-card-"] { background: var(--card); border: none !important; border-radius: 0; }
+.tbc { display: inline-block; border: 1px dashed var(--crimson); color: var(--crimson); border-radius: 999px;
+  padding: 0 0.6rem; font-size: 0.72rem; font-weight: 700; margin-left: 0.4rem; }
 
 .slot { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1.25rem;
   padding: 1rem 0; border-bottom: 1px solid var(--line); }

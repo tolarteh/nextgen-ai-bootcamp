@@ -19,6 +19,11 @@ def eyebrow(text: str) -> None:
     st.html(f'<div class="eyebrow">{text}</div>')
 
 
+def tbc(text: str = "TBC") -> str:
+    """Inline marker for details not confirmed yet."""
+    return f'<span class="tbc">{text}</span>'
+
+
 def footer() -> None:
     st.image(str(ROOT / "assets" / "crimson_logo_crimson.png"), width=140)
     st.html(f'<div class="footer">{PROGRAMME} | Hong Kong, {DATES}</div>')
